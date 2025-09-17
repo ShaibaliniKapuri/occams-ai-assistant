@@ -1,0 +1,22 @@
+# Flask and DB
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+python-dotenv
+
+# Scraping
+beautifulsoup4
+requests
+
+# AI and RAG Pipeline
+llama_index
+pyvis
+ipython
+langchain
+pypdf
+llama-index-llms-groq
+llama-index-embeddings-langchain
+langchain-community
+sentence-transformers
+torch
+transformers

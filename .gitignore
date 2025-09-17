@@ -1,0 +1,31 @@
+# Environment variables
+# IMPORTANT: Never commit your secret keys!
+.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.o_env/
+
+# Database file
+# This can be regenerated and can cause merge conflicts.
+data/app.db
+
+# Generated data files
+# These are created by your scripts and can be large.
+data/knowledge_base.txt
+data/storage/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.DS_Store
+
+# Test artifacts
+.pytest_cache/

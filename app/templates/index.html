@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Occams AI Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://unpkg.com/vue@3"></script>
+</head>
+<body>
+    <div id="app" class="chat-container">
+        <h1>Occams AI Assistant</h1>
+        <div class="chat-window">
+            <div v-for="message in messages" :class="['message', message.sender]">
+                <div class="bubble">{% raw %}{{ message.text }}{% endraw %}</div>
+            </div>
+        </div>
+        <div class="chat-input">
+            <input type="text" v-model="newMessage" @keyup.enter="sendMessage" placeholder="Type your message...">
+            <button @click="sendMessage">Send</button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
